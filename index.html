@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <h3>Adil hajuut gurvaljin mun uu</h3>   
+    </head>
+    <body>
+        <input type="number" id="num1"><br>
+        <input type="number" id="num2"><br>
+        <input type="number" id="num3"><br>
+        <button onclick="perimeter()">Click</button>
+        <p id="demo"></p>
+        <script>
+             function perimeter(){
+                var x,y,j;
+                x=document.getElementById("num1").value;
+                y=document.getElementById("num2").value;
+                j=document.getElementById("num3").value;
+                if (x===y||x===j ||y===j){
+                  document.getElementById("demo").innerHTML="adil hajuut gurvaljin";
+                }
+            
+                else{
+                   document.getElementById("demo").innerHTML="adil hajuut gurvaljin bish "; 
+                }
+             }
+        </script>
+             <li><a href="a1.html">1 ees ogson too hurteleh niilberiig oloh</a></li>
+     <li><a href="a2.html">1 ees ogson too hurteleh 3d huvaagdah toonii niilber</a></li>
+    </body>
+</html>
